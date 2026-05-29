@@ -43,7 +43,12 @@ enum MCVersion
     MC_1_21_10,
     MC_1_21_11,
     MC_1_21 = MC_1_21_11,
-    MC_NEWEST = MC_1_21,
+    // New year-based versioning (2026+). Worldgen is unchanged from 1.21.5+
+    // (frozen since the Pale Garden widening), so 26.x reuses btree215.
+    MC_26_1,
+    MC_26_1_1,
+    MC_26_1_2,
+    MC_NEWEST = MC_26_1_2,
 };
 
 enum Dimension
